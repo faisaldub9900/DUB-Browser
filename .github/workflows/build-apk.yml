@@ -39,6 +39,9 @@ jobs:
           ''', 1)
           s += '\nkotlin { jvmToolchain(17) }\n'
           p.write_text(s)
+          src = Path("app/src/main/java/com/dub/browser/MainActivity.kt")
+          code = src.read_text().replace("singleLine = true", "setSingleLine(true)")
+          src.write_text(code)
           PY
       - name: Build debug APK
         working-directory: android-project
