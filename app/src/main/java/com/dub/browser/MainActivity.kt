@@ -41,7 +41,7 @@ class MainActivity : Activity() {
         addTab(intent?.dataString ?: "nexora://start")
     }
 
-    override fun onNewIntent(intent: Intent?) {
+    override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         intent?.dataString?.let { addTab(it) }
     }
