@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
-    <application android:allowBackup="true" android:label="DUB NEXORA Browser"
+    <application android:allowBackup="true" android:label="DUB NEXORA Browser" android:icon="@drawable/ic_nexora" android:roundIcon="@drawable/ic_nexora"
         android:theme="@android:style/Theme.Material.Light.NoActionBar" android:usesCleartextTraffic="false">
         <activity android:name="com.dub.browser.MainActivity" android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
             android:launchMode="singleTop" android:exported="true">
